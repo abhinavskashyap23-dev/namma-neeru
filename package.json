@@ -1,0 +1,29 @@
+{
+  "name": "namma-neeru",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fair-price water tanker booking and price-cap enforcement for Bengaluru (MERN)",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n api,web \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "npm start -w server",
+    "seed": "npm run seed -w server",
+    "test": "npm test -w server -- --reporter=default --reporter=json --outputFile.json=../docs/test-results/api.json",
+    "test:e2e": "npm run build && node e2e/run.js",
+    "demo": "npm run build && node e2e/demo.js",
+    "docs": "node docs/build.js"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0",
+    "docx": "^9.16.2",
+    "playwright-core": "^1.66.0"
+  }
+}
