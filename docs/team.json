@@ -7,8 +7,8 @@
     { "role": "Back-End Developer", "name": "FILL IN", "usn": "FILL IN", "github": "FILL IN" },
     { "role": "Tester/Deployer", "name": "FILL IN", "usn": "FILL IN", "github": "FILL IN" }
   ],
-  "deployedLink": "FILL IN",
+  "deployedLink": "https://namma-neeru-hk1w.onrender.com",
   "documentationLink": "FILL IN",
-  "repositoryLink": "FILL IN",
+  "repositoryLink": "https://github.com/abhinavskashyap23-dev/namma-neeru",
   "demoPassword": "FILL IN"
 }

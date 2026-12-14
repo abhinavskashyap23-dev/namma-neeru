@@ -56,7 +56,7 @@ export function createApp({ loginLimit = 20, apiLimit = 1000 } = {}) {
   if (fs.existsSync(CLIENT_DIST)) {
     app.use(express.static(CLIENT_DIST, { index: false }));
     app.use((req, res, next) => {
-      if (req.method !== 'GET' || path.extname(req.path)) return next();
+      if (!['GET', 'HEAD'].includes(req.method) || path.extname(req.path)) return next();
       res.sendFile(path.join(CLIENT_DIST, 'index.html'));
     });
   }
