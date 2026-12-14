@@ -1,11 +1,11 @@
 {
   "section": "FILL IN: S001, S002 or S003",
   "members": [
-    { "role": "Scrum Master", "name": "FILL IN", "usn": "FILL IN", "github": "FILL IN" },
-    { "role": "Pre-Development Lead", "name": "FILL IN", "usn": "FILL IN", "github": "FILL IN" },
-    { "role": "Front-End Developer", "name": "FILL IN", "usn": "FILL IN", "github": "FILL IN" },
-    { "role": "Back-End Developer", "name": "FILL IN", "usn": "FILL IN", "github": "FILL IN" },
-    { "role": "Tester/Deployer", "name": "FILL IN", "usn": "FILL IN", "github": "FILL IN" }
+    { "name": "FILL IN", "usn": "FILL IN", "github": "FILL IN" },
+    { "name": "FILL IN", "usn": "FILL IN", "github": "FILL IN" },
+    { "name": "FILL IN", "usn": "FILL IN", "github": "FILL IN" },
+    { "name": "FILL IN", "usn": "FILL IN", "github": "FILL IN" },
+    { "name": "FILL IN", "usn": "FILL IN", "github": "FILL IN" }
   ],
   "deployedLink": "https://namma-neeru-hk1w.onrender.com",
   "documentationLink": "FILL IN",

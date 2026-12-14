@@ -140,7 +140,7 @@ export const board =
 export const worklogNote =
   'One row per member per working day, with a link to the commit or document as proof. Each member fills in their own rows.';
 export const worklog = [
-  ['14 Dec 2026', 'FILL IN', 'First complete version of the app, tests and this document, built with the AI coding assistant Claude Code', 'FILL IN'],
+  ['14 Dec 2026', 'FILL IN', 'First complete version of the app, tests and this document, built with the AI coding assistant Claude Code', '335a5e9'],
 ];
 
 export const testing = [

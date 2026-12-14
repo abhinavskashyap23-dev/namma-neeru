@@ -13,7 +13,8 @@ import * as C from './content.js';
 
 const at = (p) => fileURLToPath(new URL(p, import.meta.url));
 const json = (p) => JSON.parse(fs.readFileSync(at(p), 'utf8'));
-const team = json('./team.json');
+// Names and USNs go in team.private.json, which git ignores. Its values replace those in team.json.
+const team = { ...json('./team.json'), ...(fs.existsSync(at('./team.private.json')) && json('./team.private.json')) };
 fs.mkdirSync(at('../submission'), { recursive: true });
 fs.mkdirSync(at('./diagrams'), { recursive: true });
 
@@ -107,7 +108,7 @@ const children = [
   new Paragraph({ spacing: { after: 400 }, children: [new TextRun({ text: 'Fair-price water tanker booking and price-cap enforcement for Bengaluru', size: 30 })] }),
   p('Backend Development, CIA 3: project documentation'),
   p(`Section: ${team.section}`),
-  ...table(['Role', 'Name', 'USN', 'GitHub'], team.members.map((m) => [m.role, m.name, m.usn, m.github]), [3, 4, 3, 3]),
+  ...table(['Name', 'USN', 'GitHub'], team.members.map((m) => [m.name, m.usn, m.github]), [4, 3, 4]),
   ...table(['Link', 'Address'], [
     ['Live application', team.deployedLink],
     ['Source code', team.repositoryLink],
@@ -148,7 +149,7 @@ const children = [
   h2('Sprint backlog by role'), ...table(['Sprint', 'Task', 'Role responsible'], C.backlog, [1, 7, 3]),
   h2('Task board'), p(C.board),
   h2('Daily worklog'), p(C.worklogNote),
-  ...table(['Date', 'Member', 'Work done', 'Commit or link'], [...C.worklog, ...Array.from({ length: 14 }, () => ['', '', '', ''])], [2, 2, 6, 3]),
+  ...table(['Date', 'Member', 'Work done', 'Commit or link'], [...C.worklog.map(([date, , ...rest]) => [date, team.members[0].name, ...rest]), ...Array.from({ length: 14 }, () => ['', '', '', ''])], [2, 2, 6, 3]),
 
   h1('5. Test report'),
   p(`**${passed} of ${total} tests passed** in the last full run on ${ranOn}: ${apiRows.length} API tests and ${e2eRows.length} browser tests.`),

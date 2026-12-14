@@ -3,3 +3,8 @@ dist/
 .env
 *.log
 e2e/output/
+# Team names and USNs, and the documents built from them, stay out of the public repository
+docs/team.private.json
+submission/*.docx
+submission/*.pdf
+submission/FORM-ANSWERS.md

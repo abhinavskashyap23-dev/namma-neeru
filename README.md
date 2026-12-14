@@ -28,7 +28,7 @@ Open http://localhost:5173. With no `MONGODB_URI`, the app uses a temporary in-m
 | `npm test` | 46 API tests |
 | `npm run test:e2e` | 13 browser tests, which also refresh the screenshots (needs Chrome or Edge) |
 | `npm run demo` | Records the demo video |
-| `npm run docs` | Rebuilds the documentation and form answers from `docs/team.json` |
+| `npm run docs` | Rebuilds the documentation and form answers from `docs/team.json`. Names and USNs go in `docs/team.private.json`, which git ignores |
 
 ## Deploy
 
