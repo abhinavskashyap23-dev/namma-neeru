@@ -181,7 +181,7 @@ export const deployment =
   'The app runs as one free web service on Render, with its database on the free plan of MongoDB Atlas. The file render.yaml in the repository holds the settings.';
 export const deploySteps = [
   'In MongoDB Atlas, create a free cluster, a database user, and network access from anywhere (0.0.0.0/0), because Render’s free plan has no fixed address.',
-  'Copy the connection string and put the database name **namma-neeru** before the question mark.',
+  'Copy the connection string. The app chooses the database name itself.',
   'Push the code to GitHub.',
   'In Render, choose **New**, then **Blueprint**, and select the repository.',
   'Enter MONGODB_URI (the connection string) and SEED_PASSWORD (a new password for the demo accounts).',

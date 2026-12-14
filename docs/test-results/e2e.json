@@ -1,60 +1,60 @@
 {
-  "ranAt": "2026-12-14T17:31:14.948Z",
+  "ranAt": "2026-12-14T17:53:41.440Z",
   "results": [
     {
       "name": "E1 A visitor checks a price without signing in",
       "ok": true,
-      "ms": 1271
+      "ms": 1005
     },
     {
       "name": "E2 A citizen registers and books a tanker",
       "ok": true,
-      "ms": 2939
+      "ms": 1679
     },
     {
       "name": "E3 A verified operator sees the job and takes it at the cap",
       "ok": true,
-      "ms": 2995
+      "ms": 1726
     },
     {
       "name": "E4 Delivery needs the code the citizen holds",
       "ok": true,
-      "ms": 1655
+      "ms": 1234
     },
     {
       "name": "E5 Reporting a higher payment opens a case automatically",
       "ok": true,
-      "ms": 1083
+      "ms": 718
     },
     {
       "name": "E6 The operator answers the complaint",
       "ok": true,
-      "ms": 409
+      "ms": 200
     },
     {
       "name": "E7 An official upholds the case and suspends the operator",
       "ok": true,
-      "ms": 3618
+      "ms": 2292
     },
     {
       "name": "E8 An official verifies a new operator and changes a price cap",
       "ok": true,
-      "ms": 1727
+      "ms": 1254
     },
     {
       "name": "E9 An admin adds an official and sees every decision in the audit log",
       "ok": true,
-      "ms": 3826
+      "ms": 2064
     },
     {
       "name": "E10 Pages of another role, and other people's bookings, stay closed",
       "ok": true,
-      "ms": 1911
+      "ms": 831
     },
     {
       "name": "E11 Every page fits a 360 px phone without sideways scrolling",
       "ok": true,
-      "ms": 12877
+      "ms": 10715
     },
     {
       "name": "E12 No script errors or blocked resources on any page",
@@ -64,7 +64,7 @@
     {
       "name": "E13 Signing out ends the session",
       "ok": true,
-      "ms": 218
+      "ms": 90
     }
   ]
 }
